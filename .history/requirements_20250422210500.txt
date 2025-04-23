@@ -1,0 +1,5 @@
+PyYAML
+openai
+playwright
+jinja2
+python-dotenv

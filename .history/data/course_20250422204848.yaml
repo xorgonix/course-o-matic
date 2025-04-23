@@ -1,0 +1,44 @@
+course:
+  title: "Effective AI Prompting"
+  description: "Learn how to craft effective prompts for AI models."
+  lessons:
+    - id: "lesson1"
+      title: "Introduction to Prompt Engineering"
+      overview: "This lesson introduces the concept of prompt engineering and its importance."
+      metadata:
+        enriched: false
+        reviewed: false
+        notes: "Initial draft"
+      subparts:
+        - id: "subpart1"
+          title: "Understanding AI Models"
+          sections:
+            - id: "sec1"
+              title: "How AI Language Models Work"
+              content: "Large Language Models are trained on vast amounts of text data. They predict the next token based on context. Understanding this mechanism helps in crafting effective prompts."
+              bullet_points:
+                - "Models predict words based on context"
+                - "More context leads to better predictions"
+                - "Models have knowledge cutoffs"
+              metadata:
+                enriched: false
+                reviewed: false
+                notes: "Need to add technical details"
+            - id: "sec2"
+              title: "The Importance of Clear Instructions"
+              content: "Clear instructions guide the AI to produce desired outputs. Ambiguity leads to unexpected results."
+              examples:
+                - basic: "Tell me about Paris"
+                - advanced: "Describe Paris, France in terms of its architectural landmarks, focusing on buildings constructed before 1900"
+              metadata:
+                enriched: false
+                reviewed: false
+        - id: "subpart2"
+          title: "Basic Prompting Techniques"
+          sections:
+            - id: "sec1"
+              title: "Structuring Your Prompts"
+              content: "Well-structured prompts include context, instruction, input data, and output format."
+              metadata:
+                enriched: false
+                reviewed: false

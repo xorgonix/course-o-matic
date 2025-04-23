@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment (if you ever add one)
+venv/
+.env/
+
+# Logs
+logs/
+logs/*
+
+# Generated course output
+data/enriched_course.yaml
+
+# Auto-generated diagrams and screenshots
+diagrams/
+screenshots/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python environment
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Mac-specific
+*.DS_Store
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / build folders (if you add packaging later)
+build/
+dist/
+*.egg-info/
